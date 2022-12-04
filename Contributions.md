@@ -1,3 +1,6 @@
+
+# Add Campus to the cluster map
+
 Hi folks 👋 
 
 You came here because you think your campus would be cool on S42 and you want to be part of the project? You've come to the right place. 
