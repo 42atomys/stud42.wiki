@@ -19,3 +19,10 @@ So, you have the app in local or in codespace or in a galactic banana, and want 
 4. It's done 🎉 
 
 > Remember to start the linter to check your new file !
+
+For the cluster format, you can find all prefixes in the file `web/ui/src/lib/clustersMap/types.d.ts`
+
+- `P` is used to create a pillar on the cluster
+- `T:` is the prefix to create a Text component (example `T:r1` to dispaly `r1`)
+- `W:` is the prefix to create a Workspace component following by the full identifier of the host (example `W:e1r1p1` for the host `e1r1p1`)
+- `null` is used to create an empty space
