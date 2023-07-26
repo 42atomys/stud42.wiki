@@ -27,3 +27,7 @@ So, you have the app in local or in codespace or in a galactic banana, and want 
 - `null` is used to create an empty space
 
 > Remember to start the linter to check your new file !
+
+> **Note**
+> Any new campus map MUST BE validated by the campus staff. Don't worry, @42atomys will handle the validation process. Keep in mind that this is a process which will take a few days or weeks to be approved by the campus.
+> Process of each campus can be found on the [S42 - Campus integration Project](https://github.com/users/42atomys/projects/6)
