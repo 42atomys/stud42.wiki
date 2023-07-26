@@ -4,6 +4,8 @@
 
 # Add Campus to the cluster map
 
+## Code Contribution
+
 Hi folks 👋 
 
 You came here because you think your campus would be cool on S42 and you want to be part of the project? You've come to the right place. 
@@ -30,5 +32,8 @@ So, you have the app in local or in codespace or in a galactic banana, and want 
 
 ## Campus Map Staff Approval
 
-Any new campus map MUST BE validated by the campus staff. Don't worry, @42atomys will handle the validation process. Keep in mind that this is a process which will take a few days or weeks to be approved by the campus.
+Any new campus map MUST BE validated by the campus staff. Don't worry, @42atomys will handle the validation process. Keep in mind that this is a process which will take a few days or weeks to be approved by the campus. 
+
+If you are a staff member, please send an email to [contact@s42.app](mailto:contact@s42.app) to approve or decline your campus integration before a PR is created or when a PR is opened. I will contact you automatically when a PR is opened for your campus.
+
 > Process of each campus can be found on the [S42 - Campus integration Project](https://github.com/users/42atomys/projects/6)
