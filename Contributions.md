@@ -30,7 +30,7 @@ So, you have the app in local or in codespace or in a galactic banana, and want 
 
 > Remember to start the linter to check your new file !
 
-## Staff Approbation 
+## 42 Campus Staff Approbation 
 
 Any new campus map MUST BE validated by the campus staff. Don't worry, @42atomys will handle the validation process. Keep in mind that this is a process which will take a few days or weeks to be approved by the campus. 
 
